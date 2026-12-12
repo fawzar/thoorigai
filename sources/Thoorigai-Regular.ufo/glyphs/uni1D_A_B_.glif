@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DAB" format="2">
+  <advance width="302"/>
+  <unicode hex="1DAB"/>
+  <outline>
+    <contour>
+      <point x="164" y="294" type="line"/>
+      <point x="220" y="613" type="line"/>
+      <point x="315" y="620" type="line"/>
+      <point x="255" y="360" type="line"/>
+      <point x="379" y="371" type="line"/>
+      <point x="359" y="289" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -15,8 +15,8 @@ from fontTools.misc.roundTools import otRound
 ROOT=Path(__file__).resolve().parents[1]
 def main():
     font=TTFont(recalcTimestamp=False)
-    font.importXML(ROOT/'sources/FawzarBrush-Bold.ttx')
-    with UFOReader(ROOT/'sources/FawzarBrush-Bold.ufo') as reader:
+    font.importXML(ROOT/'sources/Thoorigai-Regular.ttx')
+    with UFOReader(ROOT/'sources/Thoorigai-Regular.ufo') as reader:
         gs=reader.getGlyphSet()
         assert set(gs.keys())==set(font.getGlyphOrder()), 'Glyph set changed; update companion TTX'
         for name in font.getGlyphOrder():
@@ -28,9 +28,9 @@ def main():
             font['glyf'][name]=glyph
             glyph.recalcBounds(font['glyf'])
             font['hmtx'][name]=(otRound(obj.width or 0), getattr(glyph,'xMin',0) if glyph.numberOfContours else font['hmtx'][name][1])
-    ttf=ROOT/'fonts/ttf/FawzarBrush-Bold.ttf'
+    ttf=ROOT/'fonts/ttf/Thoorigai-Regular.ttf'
     font.save(ttf)
     font=TTFont(ttf,recalcTimestamp=False)
-    font.flavor='woff2';font.save(ROOT/'fonts/webfonts/FawzarBrush-Bold.woff2')
+    font.flavor='woff2';font.save(ROOT/'fonts/webfonts/Thoorigai-Regular.woff2')
     print('Built distribution fonts from UFO + TTX sources.')
 if __name__=='__main__':main()

@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "assigned_tamil_block_codepoints": 72,
-  "unicode_mappings": 1596,
-  "glyphs": 2103,
+  "unicode_mappings": 1950,
+  "glyphs": 2460,
   "tested_shaping_strings": 330,
   "uyirmei_and_mei_sequences": 299,
   "basic_ascii": "PASS",

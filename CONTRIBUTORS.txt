@@ -1,2 +1,5 @@
-Fawzar Brush Project Authors — project design direction and derivative build.
-Noto font contributors — original open-source glyph outlines and layout.
+# People who contributed to the Thoorigai project.
+
+Fawzar <https://github.com/fawzar> (design direction, derivative build)
+Noto Sans Tamil: Jelle Bosma and the Monotype Design Team (original outlines and layout)
+Noto Sans: the Monotype Design Team (original Latin outlines)

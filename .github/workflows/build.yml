@@ -17,7 +17,7 @@ jobs:
       - run: python scripts/test_font.py
       - uses: actions/upload-artifact@v4
         with:
-          name: FawzarBrush-fonts
+          name: Thoorigai-fonts
           path: |
             fonts/
             documentation/QA-report.json

@@ -1,28 +1,28 @@
-# Fawzar Brush
+# Thoorigai
 
-**A bold, forward-leaning Unicode Tamil and Latin display font.**
+**A forward-leaning, brush-inspired display font for Tamil and Latin.**
 
-![Actual Fawzar Brush font specimen](documentation/specimen.png)
+![Thoorigai specimen](documentation/specimen.png)
 
-Fawzar Brush is a new, brush-inspired adaptation of the open-source Noto Sans Tamil and Noto Sans foundations. Its compact proportions, rising stroke endings and energetic forward lean are intended for posters, thumbnails, headlines, sports graphics, and branding. It is a clean, installable interpretation of the visual reference, not a tracing or exact copy of the reference font.
+Thoorigai (தூரிகை, "paintbrush") is a brush-inspired adaptation of the open-source Noto Sans Tamil and Noto Sans fonts. Its letters are narrowed, set at a forward lean and given a gentle, pressure-like swell along their strokes, for posters, thumbnails, headlines, sports graphics and branding.
 
 ## Download
 
-- [TrueType OpenType font](fonts/ttf/FawzarBrush-Bold.ttf) — install on macOS, Windows or Linux
-- [WOFF2 webfont](fonts/webfonts/FawzarBrush-Bold.woff2) — self-host on websites
-- [Live specimen](index.html) — open locally or deploy with GitHub Pages
+- [TrueType font](fonts/ttf/Thoorigai-Regular.ttf): install on macOS, Windows or Linux
+- [WOFF2 webfont](fonts/webfonts/Thoorigai-Regular.woff2): self-host on websites
+- [Live specimen](index.html): open locally or publish with GitHub Pages
 - [Tamil glyph chart](documentation/tamil-glyph-chart.png)
 - [Unicode mapping CSV](documentation/unicode-coverage.csv)
 
-Version 1.000 • single bold display style (weight 700) • intrinsic slant, CSS style normal.
+Version 1.000 • single display style (Regular, weight 400) • intrinsic slant, CSS style normal.
 
-### Native Unicode support
+### Unicode support
 
-- All 72 assigned code points in the main Unicode Tamil block, U+0B80–U+0BFF (unassigned slots intentionally excluded).
-- 12 vowels, 18 consonants, aytham, mei and all 216 classical uyirmei combinations, additional Grantha consonants, their vowel forms, Tamil digits and signs.
-- 1,596 total Unicode mappings and 2,103 glyphs; Basic Latin/ASCII, Latin Extended-A/B, IPA and Latin Extended-C/D letters (such as ɓ ɗ ɛ ɔ ə), spacing accents, punctuation, currency and mathematical symbols.
-- Combining accents and Tamil signs typed on their own sit correctly on the dotted circle (◌).
-- OpenType GSUB, GPOS and GDEF retained; Tamil text is editable, searchable and copyable rather than a picture or a legacy encoding.
+- All 72 assigned code points in the main Unicode Tamil block, U+0B80–U+0BFF.
+- 12 vowels, 18 consonants, aytham, mei and all 216 uyirmei combinations, Grantha consonants and their vowel forms, Tamil digits and signs.
+- 1,950 Unicode mappings and 2,460 glyphs. The Latin covers the Google Fonts Latin Core character set, Latin Extended-A/B, IPA, Latin Extended-C/D/E (such as ɓ ɗ ɛ ɔ ə), spacing accents, punctuation, currency and mathematical symbols.
+- Combining accents sit correctly on extended letters (ɔ̃, ɛ́) and on the dotted circle (◌).
+- OpenType GSUB, GPOS and GDEF are kept from Noto, so Tamil text is real Unicode: editable, searchable and copyable.
 - Historical Tamil Supplement characters (U+11FC0–U+11FFF) are not included.
 
 ## Web use
@@ -31,22 +31,22 @@ Copy the webfont folder to your site and add:
 
 ```css
 @font-face {
-  font-family: "Fawzar Brush";
-  src: url("./fonts/webfonts/FawzarBrush-Bold.woff2") format("woff2");
-  font-weight: 700;
+  font-family: "Thoorigai";
+  src: url("./fonts/webfonts/Thoorigai-Regular.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
-.heading { font: 700 3rem/1.25 "Fawzar Brush", sans-serif; }
+.heading { font: 400 3rem/1.25 "Thoorigai", sans-serif; }
 ```
 
-For Photoshop, Illustrator, Canva uploads (where permitted by the platform), and desktop publishing, install the TTF. Do not manually substitute characters; type Tamil normally using a Unicode keyboard.
+For Photoshop, Illustrator, Canva uploads and desktop publishing, install the TTF. Type Tamil normally with a Unicode keyboard.
 
 ## Sources and build
 
-The editable sources are `sources/FawzarBrush-Bold.ufo` (outlines and advances) and `sources/FawzarBrush-Bold.ttx` (complete editable TrueType and OpenType layout). The TTX companion is essential: it contains the complex script substitutions, anchors, and other tables; the UFO alone is not sufficient to compile the Tamil shaping logic.
+The editable sources are `sources/Thoorigai-Regular.ufo` (outlines and advances) and `sources/Thoorigai-Regular.ttx` (the complete TrueType and OpenType layout). The TTX is essential: it holds the Tamil substitutions, anchors and other tables that the UFO alone cannot compile.
 
-To build on Linux/macOS with Python 3.10+:
+To build on Linux or macOS with Python 3.10+:
 
 ```sh
 python3 -m venv .venv
@@ -56,32 +56,19 @@ python scripts/rebuild_from_ufo.py
 python scripts/test_font.py
 ```
 
-The tests require an installed HarfBuzz shared library (`libharfbuzz0b` on Debian/Ubuntu; `brew install harfbuzz` on macOS). Install the system library before running the tests. On Apple Silicon Macs, run the tests as `DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib python scripts/test_font.py` so Python can find Homebrew's HarfBuzz. GitHub Actions is configured to build and run the tests automatically on push or pull request.
+The tests need the HarfBuzz shared library (`libharfbuzz0b` on Debian/Ubuntu; `brew install harfbuzz` on macOS). On Apple Silicon Macs, run the tests as `DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib python scripts/test_font.py`. GitHub Actions builds and tests the font on every push and pull request.
 
-To regenerate the original brush adaptation from the bundled, credited upstream fonts:
+To regenerate the font from the bundled, credited upstream Noto fonts:
 
 ```sh
 python scripts/build.py
 python scripts/export_ufo.py
 ```
 
-This resets derivative glyph edits. For normal design work, edit the UFO, maintain corresponding TTX encoding and positioning details, and run the first build commands instead.
-You can also edit the TTX directly and regenerate the TTF using `fonttools ttx`; keep the UFO in sync before using the UFO rebuild path.
-
-## GitHub publishing
-
-1. Create a public GitHub repository (suggested slug: **fawzar-brush**).
-2. Extract the zip and upload the **contents** of this folder to the repository root, including the hidden `.github` folder.
-3. Commit the files; create a release tagged `v1.0.0` containing the TTF and WOFF2 if desired.
-4. To host the interactive specimen, go to Settings → Pages, choose the main branch and root folder.
-5. For direct webfont hosting use your GitHub Pages URL, not an invented Google Fonts API URL.
-
-## Google Fonts (not submitted)
-
-The `google-fonts/` directory contains a draft METADATA.pb, description, and a preflight checklist. A GitHub font project is not automatically listed in Google Fonts. Their onboarding review includes originality/design quality, licensing, source/build conventions, coverage and the Google Fonts QA profile. This is an OFL-licensed derivative and its eligibility for onboarding is uncertain; substantial independent design and a native Tamil typography review may be needed. This font is published on GitHub only and has not been submitted to Google Fonts. A fontbakery `check-googlefonts` run on version 1.000 reports 0 errors and 2 failures, both for rare African and phonetic Latin characters outside this font's Tamil and English scope.
-
-See [Google Fonts onboarding](https://googlefonts.github.io/gf-guide/onboarding.html), [metadata documentation](https://googlefonts.github.io/gf-guide/metadata.html) and the [QA guide](https://googlefonts.github.io/gf-guide/quality.html).
+`scripts/build.py` merges Noto Sans Tamil Bold and the Latin of Noto Sans Bold, applies the brush transformation to every outline and to the GPOS anchors and kerning, adds accent positions for extended Latin letters and the dotted circle, and sets the names and metrics. This resets any hand edits to the UFO; for normal design work, edit the UFO and run the first set of commands.
 
 ## License and credits
 
-SIL Open Font License 1.1 — see [OFL.txt](OFL.txt). You may use, share, modify, embed and redistribute this font under that license. This derivative retains the original Noto copyright notices and uses its own new family name. The upstream fonts are bundled for reproducibility under their OFL license. See [AUTHORS.txt](AUTHORS.txt).
+SIL Open Font License 1.1: see [OFL.txt](OFL.txt). The license is also available with a FAQ at https://openfontlicense.org
+
+Thoorigai is derived from Noto Sans Tamil (Jelle Bosma and the Monotype Design Team) and Noto Sans (the Monotype Design Team), Copyright 2022 The Noto Project Authors, under the SIL Open Font License 1.1. The upstream fonts are bundled in `sources/upstream` for reproducibility. See [AUTHORS.txt](AUTHORS.txt) and [CONTRIBUTORS.txt](CONTRIBUTORS.txt).

@@ -1,2 +1,2 @@
-0f0646da42bb3bded5a35f00c1ba1b4d149270f6542b080f4e517f1aaa039099  fonts/ttf/FawzarBrush-Bold.ttf
-f6203b572e1cf0fd410cd8d69265de96c8fc2571b178392f0c9bc37628646ee6  fonts/webfonts/FawzarBrush-Bold.woff2
+064028adbeeacf2edeec1e1d4fd3dd370be23e9a81bbc92c306684f1dabaa344  fonts/ttf/Thoorigai-Regular.ttf
+66ce62c700cb8d36035057910e425cc6290c108a092356f7a8bfdb479058941a  fonts/webfonts/Thoorigai-Regular.woff2

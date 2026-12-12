@@ -8,13 +8,13 @@ import ctypes.util
 import io, unicodedata, json
 
 ROOT=Path(__file__).resolve().parents[1]
-TTF=ROOT/'fonts/ttf/FawzarBrush-Bold.ttf'
-WOFF=ROOT/'fonts/webfonts/FawzarBrush-Bold.woff2'
+TTF=ROOT/'fonts/ttf/Thoorigai-Regular.ttf'
+WOFF=ROOT/'fonts/webfonts/Thoorigai-Regular.woff2'
 UPSTREAM=ROOT/'sources/upstream/NotoSansTamil-Bold.ttf'
 VOWELS='அஆஇஈஉஊஎஏஐஒஓஔ'
 CONSONANTS='கஙசஞடணதநபமயரலவழளறனஜஷஸஹஶ'
 SIGNS=['','ா','ி','ீ','ு','ூ','ெ','ே','ை','ொ','ோ','ௌ','்']
-WORDS=['தமிழ்','எழுத்துரு','முயற்சி','வெற்றி','முன்னேற்றம்','உழைப்பு','இலங்கை','பொத்துவில்','கல்வி','வாழ்க்கை','விளையாட்டு','அறிவியல்','ஸ்ரீ','க்ஷ','க்ஸ','ௐ','௧௨௩௪௫௬௭௮௯௦','Fawzar Brush 0123456789']
+WORDS=['தமிழ்','எழுத்துரு','முயற்சி','வெற்றி','முன்னேற்றம்','உழைப்பு','இலங்கை','பொத்துவில்','கல்வி','வாழ்க்கை','விளையாட்டு','அறிவியல்','ஸ்ரீ','க்ஷ','க்ஸ','ௐ','௧௨௩௪௫௬௭௮௯௦','Thoorigai 0123456789']
 class Info(C.Structure):
     _fields_=[('codepoint',C.c_uint32),('mask',C.c_uint32),('cluster',C.c_uint32),('var1',C.c_uint32),('var2',C.c_uint32)]
 def harfbuzz():

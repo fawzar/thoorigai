@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniAB47" format="2">
+  <advance width="338"/>
+  <unicode hex="AB47"/>
+  <outline>
+    <contour>
+      <point x="437" y="423" type="line"/>
+      <point x="390" y="405"/>
+      <point x="330" y="348"/>
+      <point x="310" y="294" type="qcurve"/>
+      <point x="222" y="-1" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="231" y="545" type="line"/>
+      <point x="342" y="562" type="line"/>
+      <point x="336" y="464" type="line"/>
+      <point x="339" y="465" type="line"/>
+      <point x="357" y="502"/>
+      <point x="422" y="560"/>
+      <point x="473" y="569" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

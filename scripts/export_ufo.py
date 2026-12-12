@@ -8,15 +8,15 @@ from fontTools.ufoLib import UFOWriter
 
 ROOT=Path(__file__).resolve().parents[1]
 def main():
-    font=TTFont(ROOT/'fonts/ttf/FawzarBrush-Bold.ttf')
+    font=TTFont(ROOT/'fonts/ttf/Thoorigai-Regular.ttf')
     glyf=font['glyf']
     chars=defaultdict(list)
     for cp,name in font.getBestCmap().items(): chars[name].append(cp)
-    ufo=ROOT/'sources/FawzarBrush-Bold.ufo'
+    ufo=ROOT/'sources/Thoorigai-Regular.ufo'
     with UFOWriter(ufo,formatVersion=3) as writer:
-        writer.writeInfo(SimpleNamespace(familyName='Fawzar Brush',styleName='Bold',
+        writer.writeInfo(SimpleNamespace(familyName='Thoorigai',styleName='Regular',
             unitsPerEm=1000,ascender=1100,descender=-460,versionMajor=1,versionMinor=0,
-            openTypeOS2WeightClass=700,copyright=font['name'].getDebugName(0)))
+            openTypeOS2WeightClass=400,copyright=font['name'].getDebugName(0)))
         writer.writeLib({'public.glyphOrder':font.getGlyphOrder()})
         gs=writer.getGlyphSet()
         for name in font.getGlyphOrder():

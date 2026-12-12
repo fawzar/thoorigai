@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
 import unicodedata, csv
 ROOT=Path(__file__).resolve().parents[1]
-FONT=ROOT/'fonts/ttf/FawzarBrush-Bold.ttf'
+FONT=ROOT/'fonts/ttf/Thoorigai-Regular.ttf'
 def font(size):return ImageFont.truetype(FONT,size,layout_engine=ImageFont.Layout.RAQM)
 def main():
     bg='#151619';white='#fbf7ee';orange='#ff9634'
@@ -12,20 +12,20 @@ def main():
     labels=[p for p in ('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
         '/System/Library/Fonts/Supplemental/Arial.ttf','C:/Windows/Fonts/arial.ttf') if Path(p).exists()]
     tiny=ImageFont.truetype(labels[0],22) if labels else ImageFont.load_default(22)
-    d.text((54,30),'FAWZAR BRUSH  /  01',font=tiny,fill=orange)
+    d.text((54,30),'THOORIGAI  /  01',font=tiny,fill=orange)
     d.line((55,70,1545,70),fill='#555456',width=2)
     d.text((48,90),'தமிழ் எழுத்துரு',font=font(152),fill=white,language='ta')
     d.text((60,312),'முயற்சி வெற்றி',font=font(112),fill=orange,language='ta')
     d.line((55,498,1545,498),fill='#555456',width=2)
-    groups=[('VOWELS + AYTHAM','அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ ஃ',57),('CONSONANTS','க ங ச ஞ ட ண த ந ப ம ய ர ல வ ழ ள ற ன',43),('VOWEL FORMS','க கா கி கீ கு கூ கெ கே கை கொ கோ கௌ க்',55),('LATIN + NUMERALS','FAWZAR BRUSH 0123456789  •  ௦௧௨௩௪௫௬௭௮௯',52)]
+    groups=[('VOWELS + AYTHAM','அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ ஃ',57),('CONSONANTS','க ங ச ஞ ட ண த ந ப ம ய ர ல வ ழ ள ற ன',43),('VOWEL FORMS','க கா கி கீ கு கூ கெ கே கை கொ கோ கௌ க்',55),('LATIN + NUMERALS','THOORIGAI 0123456789  •  ௦௧௨௩௪௫௬௭௮௯',52)]
     for i,(label,s,sz) in enumerate(groups):
         y=518+133*i;d.text((55,y),label,font=tiny,fill=orange)
         d.text((54,y+29),s,font=font(sz),fill=white,language='ta')
-    d.text((55,1080),'UNICODE TAMIL + LATIN  •  BOLD 700  •  VERSION 1.000  •  OFL 1.1',font=tiny,fill='#bab8b5')
+    d.text((55,1080),'UNICODE TAMIL + LATIN  •  REGULAR 400  •  VERSION 1.000  •  OFL 1.1',font=tiny,fill='#bab8b5')
     im.save(ROOT/'documentation/specimen.png')
     cons='கஙசஞடணதநபமயரலவழளறனஜஷஸஹஶ'; signs=['','ா','ி','ீ','ு','ூ','ெ','ே','ை','ொ','ோ','ௌ','்']
     chart=Image.new('RGB',(2210,2650),'#fbf7ee');d=ImageDraw.Draw(chart)
-    d.text((35,20),'FAWZAR BRUSH  /  TAMIL CONSONANT × VOWEL-SIGN CHART',font=tiny,fill='#313238')
+    d.text((35,20),'THOORIGAI  /  TAMIL CONSONANT × VOWEL-SIGN CHART',font=tiny,fill='#313238')
     labels=['a','aa','i','ii','u','uu','e','ee','ai','o','oo','au','mei']
     x0=20; y0=100; cw=166; ch=106
     for j,l in enumerate(labels): d.text((x0+j*cw+50,63),l,font=tiny,fill='#915000')

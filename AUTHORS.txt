@@ -1,4 +1,5 @@
-Original font sources © Google Inc. (2017) and Google LLC (2015).
-Noto Sans Tamil: Jelle Bosma and the Monotype Design Team.
-Noto Sans: Monotype Design Team.
-Brush-inspired derivative: Fawzar Brush Project Authors (2026).
+# This is the official list of project authors for copyright purposes.
+# Format: Name <email or URL>
+
+Fawzar <https://github.com/fawzar>
+The Noto Project Authors (Noto Sans Tamil, Noto Sans) <https://github.com/notofonts>
