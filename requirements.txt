@@ -1,2 +1,2 @@
-fonttools[woff]==4.57.0
+fonttools[woff,ufo]==4.69.1
 Pillow>=10,<13
