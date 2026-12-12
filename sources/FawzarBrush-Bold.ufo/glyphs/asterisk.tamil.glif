@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk.tamil" format="2">
+  <advance width="522"/>
+  <unicode hex="002A"/>
+  <outline>
+    <contour>
+      <point x="525" y="810" type="line"/>
+      <point x="480" y="647" type="line"/>
+      <point x="652" y="700" type="line"/>
+      <point x="654" y="567" type="line"/>
+      <point x="495" y="554" type="line"/>
+      <point x="560" y="414" type="line"/>
+      <point x="422" y="343" type="line"/>
+      <point x="394" y="488" type="line"/>
+      <point x="307" y="338" type="line"/>
+      <point x="224" y="399" type="line"/>
+      <point x="337" y="543" type="line"/>
+      <point x="201" y="545" type="line"/>
+      <point x="239" y="682" type="line"/>
+      <point x="382" y="646" type="line"/>
+      <point x="405" y="809" type="line"/>
+    </contour>
+  </outline>
+</glyph>

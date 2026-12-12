@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pauvowelsigntamil" format="2">
+  <advance width="775"/>
+  <outline>
+    <contour>
+      <point x="442" y="-250" type="line"/>
+      <point x="548" y="26" type="line"/>
+      <point x="69" y="1" type="line"/>
+      <point x="239" y="560" type="line"/>
+      <point x="375" y="573" type="line"/>
+      <point x="257" y="126" type="line"/>
+      <point x="585" y="131" type="line"/>
+      <point x="728" y="591" type="line"/>
+      <point x="860" y="589" type="line"/>
+      <point x="590" y="-234" type="line"/>
+    </contour>
+  </outline>
+</glyph>

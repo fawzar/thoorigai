@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030F" format="2">
+  <unicode hex="030F"/>
+  <outline>
+    <contour>
+      <point x="-1" y="764" type="line"/>
+      <point x="6" y="726"/>
+      <point x="37" y="640"/>
+      <point x="52" y="611" type="qcurve"/>
+      <point x="51" y="597" type="line"/>
+      <point x="-20" y="596" type="line"/>
+      <point x="-35" y="611"/>
+      <point x="-72" y="648"/>
+      <point x="-109" y="691"/>
+      <point x="-134" y="730"/>
+      <point x="-139" y="743" type="qcurve"/>
+      <point x="-136" y="755" type="line"/>
+    </contour>
+    <contour>
+      <point x="-177" y="754" type="line"/>
+      <point x="-168" y="719"/>
+      <point x="-137" y="639"/>
+      <point x="-123" y="610" type="qcurve"/>
+      <point x="-126" y="595" type="line"/>
+      <point x="-202" y="590" type="line"/>
+      <point x="-216" y="603"/>
+      <point x="-253" y="637"/>
+      <point x="-286" y="676"/>
+      <point x="-307" y="714"/>
+      <point x="-311" y="727" type="qcurve"/>
+      <point x="-307" y="737" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "assigned_tamil_block_codepoints": 72,
+  "unicode_mappings": 1596,
+  "glyphs": 2103,
+  "tested_shaping_strings": 330,
+  "uyirmei_and_mei_sequences": 299,
+  "basic_ascii": "PASS",
+  "tamil_opentype_shaping": "PASS",
+  "nfc_nfd_equivalence": "PASS",
+  "ttf_woff2_outlines_metrics_layout_parity": "PASS",
+  "upstream_tamil_shaping_parity": "PASS",
+  "full_google_fonts_qa": "NOT RUN; developer and native-type review still needed"
+}

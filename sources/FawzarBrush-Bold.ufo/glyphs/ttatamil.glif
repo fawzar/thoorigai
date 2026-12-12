@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ttatamil" format="2">
+  <advance width="695"/>
+  <unicode hex="0B9F"/>
+  <outline>
+    <contour>
+      <point x="64" y="-3" type="line"/>
+      <point x="236" y="561" type="line"/>
+      <point x="379" y="575" type="line"/>
+      <point x="260" y="129" type="line"/>
+      <point x="712" y="148" type="line"/>
+      <point x="657" y="19" type="line"/>
+    </contour>
+  </outline>
+</glyph>

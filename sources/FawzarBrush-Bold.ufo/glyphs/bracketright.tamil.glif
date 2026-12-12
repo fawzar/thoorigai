@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketright.tamil" format="2">
+  <advance width="329"/>
+  <unicode hex="005D"/>
+  <outline>
+    <contour>
+      <point x="-52" y="-240" type="line"/>
+      <point x="-24" y="-130" type="line"/>
+      <point x="66" y="-140" type="line"/>
+      <point x="323" y="698" type="line"/>
+      <point x="227" y="691" type="line"/>
+      <point x="257" y="817" type="line"/>
+      <point x="469" y="806" type="line"/>
+      <point x="153" y="-246" type="line"/>
+    </contour>
+  </outline>
+</glyph>

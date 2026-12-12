@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slash.tamil" format="2">
+  <advance width="407"/>
+  <unicode hex="002F"/>
+  <outline>
+    <contour>
+      <point x="-69" y="-237" type="line"/>
+      <point x="469" y="808" type="line"/>
+      <point x="588" y="816" type="line"/>
+      <point x="43" y="-244" type="line"/>
+    </contour>
+  </outline>
+</glyph>

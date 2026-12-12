@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obreve" format="2">
+  <advance width="743"/>
+  <unicode hex="014E"/>
+  <outline>
+    <contour>
+      <point x="817" y="389" type="qcurve"/>
+      <point x="789" y="275"/>
+      <point x="648" y="90"/>
+      <point x="464" y="1"/>
+      <point x="354" y="-2" type="qcurve"/>
+      <point x="241" y="-14"/>
+      <point x="145" y="84"/>
+      <point x="152" y="257"/>
+      <point x="186" y="366" type="qcurve"/>
+      <point x="204" y="471"/>
+      <point x="287" y="651"/>
+      <point x="458" y="758"/>
+      <point x="567" y="752" type="qcurve"/>
+      <point x="672" y="755"/>
+      <point x="794" y="662"/>
+      <point x="834" y="496"/>
+    </contour>
+    <contour>
+      <point x="324" y="371" type="qcurve"/>
+      <point x="291" y="262"/>
+      <point x="325" y="136"/>
+      <point x="409" y="142" type="qcurve"/>
+      <point x="486" y="154"/>
+      <point x="601" y="272"/>
+      <point x="650" y="383" type="qcurve"/>
+      <point x="692" y="500"/>
+      <point x="634" y="626"/>
+      <point x="541" y="613" type="qcurve"/>
+      <point x="462" y="597"/>
+      <point x="357" y="475"/>
+    </contour>
+    <contour>
+      <point x="814" y="987" type="line"/>
+      <point x="785" y="892"/>
+      <point x="652" y="778"/>
+      <point x="571" y="782" type="qcurve"/>
+      <point x="496" y="781"/>
+      <point x="433" y="864"/>
+      <point x="438" y="945" type="qcurve"/>
+      <point x="519" y="948" type="line"/>
+      <point x="511" y="914"/>
+      <point x="534" y="898"/>
+      <point x="572" y="896"/>
+      <point x="597" y="899" type="qcurve"/>
+      <point x="618" y="902"/>
+      <point x="664" y="921"/>
+      <point x="703" y="946"/>
+      <point x="720" y="976" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

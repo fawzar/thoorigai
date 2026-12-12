@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal.tamil" format="2">
+  <advance width="540"/>
+  <unicode hex="003D"/>
+  <outline>
+    <contour>
+      <point x="184" y="401" type="line"/>
+      <point x="202" y="513" type="line"/>
+      <point x="652" y="545" type="line"/>
+      <point x="620" y="411" type="line"/>
+    </contour>
+    <contour>
+      <point x="122" y="197" type="line"/>
+      <point x="165" y="322" type="line"/>
+      <point x="593" y="335" type="line"/>
+      <point x="546" y="195" type="line"/>
+    </contour>
+  </outline>
+</glyph>

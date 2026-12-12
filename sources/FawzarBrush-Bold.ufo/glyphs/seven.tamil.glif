@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.tamil" format="2">
+  <advance width="540"/>
+  <unicode hex="0037"/>
+  <outline>
+    <contour>
+      <point x="91" y="7" type="line"/>
+      <point x="514" y="609" type="line"/>
+      <point x="198" y="578" type="line"/>
+      <point x="227" y="724" type="line"/>
+      <point x="692" y="743" type="line"/>
+      <point x="682" y="644" type="line"/>
+      <point x="253" y="3" type="line"/>
+    </contour>
+  </outline>
+</glyph>

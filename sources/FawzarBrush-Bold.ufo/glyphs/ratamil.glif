@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ratamil" format="2">
+  <advance width="650"/>
+  <unicode hex="0BB0"/>
+  <outline>
+    <contour>
+      <point x="187" y="-230" type="line"/>
+      <point x="128" y="-122" type="line"/>
+      <point x="359" y="52" type="line"/>
+      <point x="485" y="474" type="line"/>
+      <point x="355" y="463" type="line"/>
+      <point x="218" y="6" type="line"/>
+      <point x="65" y="1" type="line"/>
+      <point x="235" y="568" type="line"/>
+      <point x="796" y="593" type="line"/>
+      <point x="783" y="474" type="line"/>
+      <point x="651" y="480" type="line"/>
+      <point x="489" y="23" type="line"/>
+    </contour>
+  </outline>
+</glyph>

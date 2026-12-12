@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni206B" format="2">
+  <unicode hex="206B"/>
+  <outline>
+    <contour>
+      <point x="-67" y="-129" type="line"/>
+      <point x="144" y="474" type="line"/>
+      <point x="57" y="469" type="line"/>
+      <point x="84" y="694" type="line"/>
+      <point x="312" y="699" type="line"/>
+      <point x="265" y="476" type="line"/>
+      <point x="183" y="475" type="line"/>
+      <point x="-28" y="-130" type="line"/>
+    </contour>
+    <contour>
+      <point x="101" y="509" type="line"/>
+      <point x="222" y="528" type="line"/>
+      <point x="247" y="638" type="line"/>
+      <point x="128" y="629" type="line"/>
+    </contour>
+  </outline>
+</glyph>

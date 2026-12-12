@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endash.tamil" format="2">
+  <advance width="474"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="136" y="242" type="line"/>
+      <point x="176" y="381" type="line"/>
+      <point x="546" y="397" type="line"/>
+      <point x="499" y="243" type="line"/>
+    </contour>
+  </outline>
+</glyph>

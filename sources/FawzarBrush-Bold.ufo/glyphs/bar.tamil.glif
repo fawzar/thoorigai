@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar.tamil" format="2">
+  <advance width="520"/>
+  <unicode hex="007C"/>
+  <outline>
+    <contour>
+      <point x="98" y="-245" type="line"/>
+      <point x="416" y="803" type="line"/>
+      <point x="517" y="809" type="line"/>
+      <point x="203" y="-243" type="line"/>
+    </contour>
+  </outline>
+</glyph>

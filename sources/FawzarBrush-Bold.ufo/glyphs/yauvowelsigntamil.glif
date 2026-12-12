@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yauvowelsigntamil" format="2">
+  <advance width="963"/>
+  <outline>
+    <contour>
+      <point x="225" y="-6" type="qcurve"/>
+      <point x="184" y="-9"/>
+      <point x="139" y="15"/>
+      <point x="130" y="40" type="qcurve"/>
+      <point x="123" y="63"/>
+      <point x="129" y="139"/>
+      <point x="160" y="216" type="qcurve"/>
+      <point x="238" y="561" type="line"/>
+      <point x="375" y="574" type="line"/>
+      <point x="293" y="231" type="line"/>
+      <point x="282" y="193"/>
+      <point x="272" y="147"/>
+      <point x="278" y="133" type="qcurve"/>
+      <point x="287" y="115"/>
+      <point x="314" y="115" type="qcurve"/>
+      <point x="332" y="117"/>
+      <point x="367" y="135"/>
+      <point x="385" y="148" type="qcurve"/>
+      <point x="502" y="587" type="line"/>
+      <point x="650" y="591" type="line"/>
+      <point x="509" y="125" type="line"/>
+      <point x="780" y="145" type="line"/>
+      <point x="905" y="590" type="line"/>
+      <point x="1039" y="601" type="line"/>
+      <point x="771" y="-239" type="line"/>
+      <point x="642" y="-232" type="line"/>
+      <point x="732" y="33" type="line"/>
+      <point x="335" y="14" type="line"/>
+      <point x="346" y="43" type="line"/>
+      <point x="320" y="20"/>
+      <point x="258" y="-6"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1CDA" format="2">
+  <unicode hex="1CDA"/>
+  <outline>
+    <contour>
+      <point x="-139" y="860" type="line"/>
+      <point x="-47" y="865" type="line"/>
+      <point x="-70" y="639" type="line"/>
+      <point x="-180" y="637" type="line"/>
+    </contour>
+    <contour>
+      <point x="-3" y="875" type="line"/>
+      <point x="104" y="877" type="line"/>
+      <point x="51" y="644" type="line"/>
+      <point x="-36" y="647" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,2 @@
+Fawzar Brush Project Authors — project design direction and derivative build.
+Noto font contributors — original open-source glyph outlines and layout.

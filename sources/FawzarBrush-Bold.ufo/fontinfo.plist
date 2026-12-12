@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>1100</integer>
+    <key>copyright</key>
+    <string>Copyright 2017 Google Inc. All Rights Reserved. Copyright 2015 Google LLC. All Rights Reserved. Modified 2026 by the Fawzar Brush Project Authors.</string>
+    <key>descender</key>
+    <integer>-460</integer>
+    <key>familyName</key>
+    <string>Fawzar Brush</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>700</integer>
+    <key>styleName</key>
+    <string>Bold</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>0</integer>
+  </dict>
+</plist>

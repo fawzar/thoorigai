@@ -1,0 +1,2 @@
+0f0646da42bb3bded5a35f00c1ba1b4d149270f6542b080f4e517f1aaa039099  fonts/ttf/FawzarBrush-Bold.ttf
+f6203b572e1cf0fd410cd8d69265de96c8fc2571b178392f0c9bc37628646ee6  fonts/webfonts/FawzarBrush-Bold.woff2

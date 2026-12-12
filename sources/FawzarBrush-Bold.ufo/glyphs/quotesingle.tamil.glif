@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesingle.tamil" format="2">
+  <advance width="267"/>
+  <unicode hex="0027"/>
+  <outline>
+    <contour>
+      <point x="245" y="541" type="line"/>
+      <point x="277" y="806" type="line"/>
+      <point x="414" y="804" type="line"/>
+      <point x="338" y="544" type="line"/>
+    </contour>
+  </outline>
+</glyph>

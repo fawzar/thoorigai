@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minus.tamil" format="2">
+  <advance width="540"/>
+  <unicode hex="2212"/>
+  <outline>
+    <contour>
+      <point x="159" y="300" type="line"/>
+      <point x="187" y="418" type="line"/>
+      <point x="627" y="444" type="line"/>
+      <point x="584" y="301" type="line"/>
+    </contour>
+  </outline>
+</glyph>
